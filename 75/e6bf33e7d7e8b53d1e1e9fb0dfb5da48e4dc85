@@ -1,0 +1,26 @@
+analysis/final_comparisons.csv
+  h_18296f754046f7 1-7
+analysis/final_confidence_intervals.csv
+  h_18296f754046f7 1-78
+analysis/final_paired_sensitivity.csv
+  h_18296f754046f7 1-7
+analysis/final_rq2_comparisons.csv
+  h_18296f754046f7 1-10
+analysis/final_statistics.md
+  h_18296f754046f7 1-82
+analysis/final_statistics.py
+  h_18296f754046f7 1-250
+analysis/test_final_statistics.py
+  h_18296f754046f7 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "75e6bf33e7d7e8b53d1e1e9fb0dfb5da48e4dc85",
+  "prompts": {},
+  "humans": {
+    "h_18296f754046f7": {
+      "author": "WanderingWalnut <naveed.khan1@ucalgary.ca>"
+    }
+  }
+}
